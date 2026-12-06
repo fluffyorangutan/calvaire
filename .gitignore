@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+# never commit chats, backups or exports
+*.json
+result/
+out/
+AppDomainGroup-*/
+*.sqlite
+.DS_Store
+.claude/
+# an archive folder is never part of the repo
+record/
+view/
+*.tsv
+*.html
+*.sparsebundle
+*.sqlite-wal
+*.sqlite-shm
+Manifest.db
+_chat.txt
+*.vcf
+*.calvaire-*
+.calvaire-tmp.part
+# iCloud sync copies (e.g. "README 2.md")
+* 2.*
